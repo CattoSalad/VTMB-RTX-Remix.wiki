@@ -12,3 +12,6 @@ The game was originally a flop and had many bugs. A mod has been created and is 
 ### The Engine
 The game runs on the original **Source engine**. It does have some quirks that make it slightly different to how Valve utilised it for Half-Life 2. It also lacks some functionality included in other games with the same engine.
 
+### Getting Started
+[How to get started](https://github.com/CattoSalad/VTMB-RTX-Remix/wiki/Getting-Started)
+
