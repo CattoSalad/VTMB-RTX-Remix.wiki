@@ -7,7 +7,7 @@ Vampire: The Masquerade Bloodlines is a cult classic RPG game developed by Troik
 The game was originally a flop and had many bugs. A mod has been created and is maintained by [Wesp5](https://www.moddb.com/mods/vtmb-unofficial-patch) that aims to fix most bugs and allow the game to run on modern hardware. Known as the **Unofficial Patch**. Additionally a **Plus Patch** can be installed, it comes bundled in the same installer.
 
 * **Unofficial Patch** delivers the experience the developers intended, being the vanilla option to play the game how it was released (with only bug fixes).
-* **Plus Patch** aims to restore and even reimagine some cut content, staying a bit from the vanilla experience.
+* **Plus Patch** aims to restore and even reimagine some cut content, straying a bit from the vanilla experience.
 
 ### The Engine
 The game runs on the original **Source engine**. It does have some quirks that make it slightly different to how Valve utilised it for Half-Life 2. It also lacks some functionality included in other games with the same engine.
