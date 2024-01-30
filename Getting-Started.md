@@ -12,5 +12,5 @@ The installation process involves installing Nvidia's omniverse. Once it is inst
 ### Enabling RTX Remix Runtime:
 1. Install Remix Runtime in main folder with the game's executable. Unlike other Source engine games, this will be outside of the Bin folder.
     * Copy from: `C:\Users\"Your User"\AppData\Local\ov\pkg\rtx-remix-2024.1.1\deps\remix_runtime\runtime`
-2. Set launch args to `-game Unofficial_Patch -dxlevel 70 +mat_dxlevel 70 -window`.
+2. Set launch args to `-game Unofficial_Patch -dxlevel 70 +mat_dxlevel 70 +r_frustumcullworld 0 +c_frustumcull 0 -window` [(More about args here)](https://github.com/CattoSalad/VTMB-RTX-Remix/wiki/Launch-Args)
 3. Drop [`rtx.conf`](https://github.com/CattoSalad/VTMB-RTX-Remix/blob/main/rtx.conf) in the main directory to import the settings.
