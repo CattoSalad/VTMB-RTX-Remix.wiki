@@ -17,6 +17,9 @@ Seems to be better with than without.
 
 `+r_novis 1` seems to help quite a lot with invisible walls. Almost ruling out that problem entirely however I experience some strange stutters in places where I used to be able to see these invisible textures.
 
+##### unknown
+I am unsure what `-novid` does. I didn't notice any differences.
+
 ##### what breaks it?
 `+r_worldlights 16` results in a black screen after loading.
 
