@@ -26,4 +26,4 @@ Such as the floors on the blood bank (back entrance of the medical clinic in San
 <img src="https://github.com/CattoSalad/VTMB-RTX-Remix/assets/71943884/a702abee-9068-4013-9c61-83e6b3b95276" width="450" height="330">
 
 Some walls for the car park in Santa Monica aren't affected by this change:
-<img src="https://github.com/CattoSalad/VTMB-RTX-Remix/assets/71943884/5733b191-fccb-46d4-88ca-83d2c0ec0ead" width="1707" height="720">
+<img src="https://github.com/CattoSalad/VTMB-RTX-Remix/assets/71943884/5733b191-fccb-46d4-88ca-83d2c0ec0ead" width="800" height="342">
