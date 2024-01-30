@@ -38,6 +38,6 @@ Some walls for the car park in Santa Monica aren't affected by this change:
 Combining: `+r_novis 1 +r_frustumcullworld 0 +c_frustumcull 0` nearly fixes all the issues. But some stutters are still present at some places. 
 <img src="https://github.com/CattoSalad/VTMB-RTX-Remix/assets/71943884/ba37e32c-5b91-4ade-9bb3-76c0785f98c4" width="800" height="342">
 
-Additionally the sky changes (unsure if for better or worse in terms of RTX Remix compatibility)
+Additionally the sky changes when using `+r_novis 1` (unsure if for better or worse in terms of RTX Remix compatibility)
 
 <img src="https://github.com/CattoSalad/VTMB-RTX-Remix/assets/71943884/33a8dc0b-16c0-48d1-aa52-7d712371bc1e" width="800" height="342">
