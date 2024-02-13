@@ -38,7 +38,7 @@ Replace **PATH TO GAME** with the path to your game and replace **PATH TO REPO**
 
 RECOMMENDED if you intend to work on the repo
 
-- Rename or Delete your `rtx-remix` folder inside of your game folder
+- Rename or Delete your `rtx-remix` folder and `rtx.conf` file inside of your game folder
 - Open CMD as Admin
 
 * run `mklink /J "PATH TO GAME\rtx-remix\" "PATH TO REPO\rtx-remix\"`
