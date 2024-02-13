@@ -41,7 +41,8 @@ RECOMMENDED if you intend to work on the repo
 - Rename or Delete your `rtx-remix` folder inside of your game folder
 - Open CMD as Admin
 
-* run `mklink /J "PATH TO GAME\rtx-remix\vtmb_rtx_remix.usd" "PATH TO REPO\rtx-remix\vtmb_rtx_remix.usd"`
+* run `mklink /J "PATH TO GAME\rtx-remix\" "PATH TO REPO\rtx-remix\"`
+* run `mklink "PATH TO GAME\rtx.conf" "PATH TO REPO\rtx.conf"`
 
 This will link your game's rtx-remix folder to the rtx-remix folder on the repo which will allow you to take captures directly to the repo. Update and make changes to the mod, while facilitating colaboration.
 
